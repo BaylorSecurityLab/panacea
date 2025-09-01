@@ -94,6 +94,7 @@ A. Orojo, E. El-Mahmoud, and G. Speegle. (2025). "Assessing the Impact of Access
   title     = {Assessing the Impact of Access Control Policies on Data Accessibility in Distributed NoSQL Environments},
   year      = {2025}
 }
+```
 
 ## License
 
