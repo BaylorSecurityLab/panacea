@@ -18,7 +18,7 @@ The Access Control View System consists of the following main components:
 
 ## Requirements
 
-- Python 3.x
+- Python 3.11
 - MongoDB
 
 ## Installation
@@ -26,7 +26,7 @@ The Access Control View System consists of the following main components:
 1. Clone the repository:
 
     ```sh
-    git clone https://github.com/your-username/access-control-view-system.git
+    git clone https://github.com/labackdoor/panacea.git
     ```
 
 2. Install the required dependencies:
@@ -73,6 +73,30 @@ The system can be configured by modifying the following files:
 
 Contributions to the Access Control View System are welcome! If you find any issues or have suggestions for improvements, please open an issue or submit a pull request.
 
+## Citation
+
+If this research is useful for your work, please cite our paper. 📜
+
+***
+
+### Plain Text
+
+A. Orojo, E. El-Mahmoud, and G. Speegle. (2025). "Assessing the Impact of Access Control Policies on Data Accessibility in Distributed NoSQL Environments." *The 24th International Conference on Security & Management (SAM'25)*.
+
+***
+
+### BibTeX
+
+```bibtex
+@inproceedings{orojo2025assessing,
+  author    = {Orojo, A. and El-Mahmoud, E. and Speegle, G.},
+  booktitle = {The 24th International Conference on Security \& Management},
+  title     = {Assessing the Impact of Access Control Policies on Data Accessibility in Distributed NoSQL Environments},
+  year      = {2025}
+}
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+
